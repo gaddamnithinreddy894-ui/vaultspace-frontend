@@ -1,0 +1,77 @@
+.cinematic-entry {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  background: #000;
+  z-index: 9999;
+}
+
+.cinematic-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.cinematic-overlay {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(
+    to bottom,
+    transparent 55%,
+    rgba(0, 0, 0, 0.75) 100%
+  );
+}
+
+.entry-content {
+  position: absolute;
+  bottom: 8%;
+  left: 0;
+  width: 100%;
+  text-align: center;
+  z-index: 2;
+  animation: entryReveal 1.5s ease-out;
+}
+
+.entry-subtitle {
+  color: #f5e6d0;
+  font-size: clamp(16px, 2vw, 24px);
+  text-shadow: 0 2px 8px #000;
+  margin: 0 0 20px;
+}
+
+.enter-gallery-btn {
+  padding: 15px 38px;
+  font-size: 18px;
+  letter-spacing: 2px;
+  color: #f5d69b;
+  background: #171008;
+  border: 1px solid #c49a58;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s, color 0.3s;
+}
+
+.enter-gallery-btn:hover {
+  background: #d6aa62;
+  color: #171008;
+}
+
+@keyframes entryReveal {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .entry-content {
+    animation: none;
+  }
+}

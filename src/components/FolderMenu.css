@@ -1,0 +1,78 @@
+.folder-menu-wrap {
+  position: relative;
+  display: inline-block;
+}
+
+.folder-chip {
+  display: flex;
+  align-items: center;
+  border: 1px solid #7043a1;
+  border-radius: 12px;
+  background: #21172f;
+  overflow: hidden;
+}
+
+.folder-chip.current {
+  background: linear-gradient(135deg, #6332c7, #943be3);
+  border-color: #b981ff;
+  box-shadow: 0 0 15px #8e40ed66;
+}
+
+.folder-chip.chosen {
+  outline: 2px solid #ffd58a;
+}
+
+.folder-open,
+.folder-dots {
+  background: transparent;
+  color: #ffffff;
+  border: none;
+  cursor: pointer;
+}
+
+.folder-open {
+  padding: 12px 14px;
+  font-size: 15px;
+}
+
+.folder-dots {
+  padding: 8px 12px;
+  font-size: 23px;
+}
+
+.folder-dots:hover {
+  background: #ffffff20;
+}
+
+.folder-dropdown {
+  position: absolute;
+  top: calc(100% + 6px);
+  right: 0;
+  width: 155px;
+  padding: 6px;
+  z-index: 100;
+  background: #20152e;
+  border: 1px solid #9c61dc;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px #0009;
+}
+
+.folder-dropdown button {
+  display: block;
+  width: 100%;
+  padding: 11px;
+  background: transparent;
+  border: none;
+  border-radius: 7px;
+  text-align: left;
+  color: white;
+  cursor: pointer;
+}
+
+.folder-dropdown button:hover {
+  background: #493065;
+}
+
+.folder-dropdown .folder-delete {
+  color: #ff929f;
+}

@@ -1,0 +1,174 @@
+.gallery-login {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: auto;
+  padding: 24px;
+  box-sizing: border-box;
+  background:
+    radial-gradient(ellipse at 15% 50%, #57300f 0%, transparent 40%),
+    radial-gradient(ellipse at 85% 60%, #643a16 0%, transparent 40%),
+    radial-gradient(ellipse at 50% 100%, #8b571e 0%, transparent 35%),
+    #080705;
+  color: #ffe4b5;
+}
+
+.gallery-login::before {
+  content: "";
+  position: fixed;
+  inset: -30%;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse, #e8a34125, transparent 55%);
+  animation: goldenSmoke 8s ease-in-out infinite alternate;
+}
+
+.gallery-login .login-card {
+  position: relative;
+  width: 100%;
+  max-width: 460px;
+  padding: 35px;
+  box-sizing: border-box;
+  border: 1px solid #d8a75d;
+  border-radius: 24px;
+  background: rgba(15, 11, 7, 0.88);
+  backdrop-filter: blur(20px);
+  box-shadow:
+    0 0 15px #d99a4266,
+    0 0 60px #d99a4233,
+    inset 0 0 20px #d99a421a;
+  animation: cardReveal 1s ease-out;
+}
+
+.gallery-login .gold-logo {
+  width: 75px;
+  height: 75px;
+  margin: 0 auto 15px;
+  display: grid;
+  place-items: center;
+  color: #ffd58a;
+  border: 2px solid #e5b35f;
+  border-radius: 18px;
+  font-size: 40px;
+  background: #25190c;
+  box-shadow: 0 0 25px #e6a64177;
+}
+
+.gallery-login h1 {
+  margin: 0;
+  text-align: center;
+  font-family: Georgia, serif;
+  font-size: 44px;
+  color: #f5cb83;
+  text-shadow: 0 0 20px #d89439aa;
+}
+
+.gallery-login .login-description {
+  text-align: center;
+  font-size: 12px;
+  letter-spacing: 3px;
+  color: #e5c697;
+  margin: 10px 0 30px;
+}
+
+.gallery-login label {
+  display: block;
+  margin: 18px 0;
+  font-size: 16px;
+  color: #ffe4b5;
+}
+
+.gallery-login input {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 14px;
+  margin-top: 8px;
+  border: 1px solid #896333;
+  border-radius: 10px;
+  background: #110e0a;
+  color: #fff2dc;
+  font-size: 16px;
+}
+
+.gallery-login input:focus {
+  outline: none;
+  border-color: #ffd17d;
+  box-shadow: 0 0 15px #d9a05266;
+}
+
+.gallery-login .gold-button {
+  width: 100%;
+  padding: 15px;
+  border: 1px solid #ffe2a0;
+  border-radius: 10px;
+  background: linear-gradient(
+    135deg, #ffe39a, #d99a36, #f8cf7b
+  );
+  color: #241500;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 0 20px #d99a4255;
+  transition: transform 0.3s;
+}
+
+.gallery-login .gold-button:hover {
+  transform: scale(1.03);
+  box-shadow: 0 0 30px #d99a4299;
+}
+
+.gallery-login .create-link {
+  display: block;
+  margin: 22px auto 0;
+  border: none;
+  background: transparent;
+  color: #f3c77c;
+  font-size: 16px;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.gallery-login .login-error {
+  color: #ff9696;
+  font-size: 14px;
+}
+
+.gallery-login small {
+  display: block;
+  text-align: center;
+  color: #bca98d;
+  margin-top: 20px;
+  line-height: 1.5;
+}
+
+@keyframes goldenSmoke {
+  from {
+    transform: translateX(-8%) scale(1);
+    opacity: 0.5;
+  }
+  to {
+    transform: translateX(8%) scale(1.2);
+    opacity: 1;
+  }
+}
+
+@keyframes cardReveal {
+  from {
+    opacity: 0;
+    transform: translateY(35px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gallery-login::before,
+  .gallery-login .login-card {
+    animation: none;
+  }
+}
