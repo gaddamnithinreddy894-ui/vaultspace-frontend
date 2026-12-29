@@ -9,7 +9,10 @@ import "./components/Dashboard.css";
 import "./components/GalleryDashboard.css";
 import "./components/GalleryLogin.css";
 
-const API = import.meta.env.VITE_API_URL;
+const API = import.meta.env.VITE_API_URL?.trim().replace(/\/+$/, "");
+if (!API) {
+  throw new Error("VITE_API_URL is missing");
+}
 // ================= API REQUEST =================
 
 async function request(

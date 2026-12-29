@@ -55,7 +55,7 @@ export default function EmailLogin({ request, onSession }) {
         body: {
           email: email.trim().toLowerCase(),
           otp,
-          purpose: mode
+          purpose: mode 
         }
       });
 
